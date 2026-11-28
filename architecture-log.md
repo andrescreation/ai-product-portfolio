@@ -22,7 +22,8 @@
   - Created `.github/workflows/vercel-ci.yml` triggered on `push` and `pull_request` to `andre` and `main` running the malware gate, tracked forbidden file check, `pnpm install --frozen-lockfile --ignore-scripts`, `npx tsc --noEmit`, and `CI=true pnpm run build` on Node 22.
   - Enforced strict TypeScript build verification (`typescript: { ignoreBuildErrors: false }` in `next.config.mjs`), synchronized `package.json` specifiers with `pnpm-lock.yaml`, audited executable baseline in `.safe-install-allowlist`, and verified `npx tsc --noEmit`, `CI=false pnpm run build`, and `CI=true pnpm run build` all pass with 0 errors.
   - Executed Live Browser E2E & Visual Integrity verification on `http://localhost:3101` across Desktop (`1280x800`) and Mobile (`375x812`) viewports plus the 27/27 Pre-Launch Security Audit.
+  - Updated Hero designer attribution to `Andre` (`I'm Andre, AI Digital Product Designer` in `components/sections/hero.tsx`) and updated all `mailto:` links and contact email displays in `components/sections/final-cta.tsx` and `components/layout/footer.tsx` to `andrescreation1@gmail.com`.
 - **Why:**
-  - To guarantee zero-defect CI/CD deployment to Vercel, prevent supply-chain or code-injection vectors, and empirically verify runtime UI/UX integrity before pushing to GitHub.
+  - To guarantee zero-defect CI/CD deployment to Vercel, prevent supply-chain or code-injection vectors, personalize the portfolio identity/contact links to Andre (`andrescreation1@gmail.com`), and empirically verify runtime UI/UX integrity.
 - **Operational Trade-Offs:**
   - Strict TypeScript checking (`ignoreBuildErrors: false`) and frozen lockfile enforcement require all future schema or dependency updates to pass static analysis and lockfile synchronization prior to merge.
