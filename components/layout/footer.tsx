@@ -48,11 +48,11 @@ export function Footer() {
             </div>
             <div className="mt-4">
               <Link
-                href="mailto:hello@portfolio.com"
+                href="mailto:andrescreation1@gmail.com"
                 className="text-sm transition-colors hover:underline"
                 style={{ color: "#203eec" }}
               >
-                hello@portfolio.com
+                andrescreation1@gmail.com
               </Link>
             </div>
           </div>
